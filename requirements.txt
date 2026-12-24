@@ -1,1 +1,14 @@
-# TODO: pip freeze > requirements.txt after confirming your env
+jupyter
+kagglehub
+matplotlib
+numpy
+pandas
+scikit-learn
+scipy
+seaborn
+spacy
+textblob
+torch
+torchvision
+tqdm
+yfinance

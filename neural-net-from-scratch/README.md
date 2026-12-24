@@ -1,3 +1,5 @@
-# Neural Net From Scratch
+# Neural Network from Scratch
 
-TODO: one paragraph -- what this notebook explores.
+Meant to become a digit classifier written in NumPy.
+
+**Status:** Not started. It contains only the data-loading step, which currently fails.

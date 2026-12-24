@@ -1,3 +1,5 @@
-# Logistic Regression Pytorch
+# Logistic Regression in PyTorch
 
-TODO: one paragraph -- what this notebook explores.
+Trains a logistic regression `nn.Module` on a synthetic two-feature dataset and plots the loss curve and decision boundary.
+
+**Status:** 100% test accuracy, on an easy synthetic dataset.

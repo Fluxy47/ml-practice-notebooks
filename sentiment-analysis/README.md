@@ -1,3 +1,5 @@
-# Sentiment Analysis
+# Sentiment Analysis on Product Reviews
 
-TODO: one paragraph -- what this notebook explores.
+Loads 50,000 product reviews and maps star ratings to negative, neutral and positive labels.
+
+**Status:** Early draft. It stops after basic cleaning.
